@@ -1,6 +1,6 @@
 Welcome to the (Richonguzman / CD2RXU) LoRa_APRS_iGate wiki!
 
-This Firmware started as a DIY *LoRa APRS iGate* with just an ESP32 Wroom and a SX1278 Module and then migrated to the TTGO boads. The main goal was always to get all the functionality of the traditional VHF APRS but with a few improvements based on new technology available.
+This Firmware started as a DIY *LoRa APRS iGate* with just an ESP32 Wroom and a SX1278 Module and then migrated to the TTGO Lilygo LoRa boards. The main goal was always to get all the functionality of the traditional VHF APRS but with a few improvements based on new technology available.
 
 So far this iGate has the ability to:
 - Receive LoRa APRS packets and upload them to APRS-IS servers.
