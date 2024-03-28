@@ -1,4 +1,8 @@
 ### Supported Boards and Buying Links
+This are Affiliated Links (no extra cost for you, but helps us to get new boards to test and support)
+
+
+____________________________________________
 
 TTGO - Lora32 v2.1 : [Aliexpress](https://s.click.aliexpress.com/e/_DkFsTJf)
 
