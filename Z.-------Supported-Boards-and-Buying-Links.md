@@ -45,6 +45,3 @@ Extras:
 Oled Screen SSD1306 : [Aliexpress](https://s.click.aliexpress.com/e/_DkgZoBj)
 
 ____________________________________________
-
-
-____________________________________________
