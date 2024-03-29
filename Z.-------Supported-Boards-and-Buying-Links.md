@@ -4,7 +4,7 @@ This are Affiliated Links (no extra cost for you, but helps us to get new boards
 
 ____________________________________________
 
-TTGO - Lora32 v2.1 : [Aliexpress](https://s.click.aliexpress.com/e/_DkFsTJf)
+TTGO - Lora32 v2.1 : [Aliexpress](https://s.click.aliexpress.com/e/_DkFsTJf) ,  [Lilygo](https://www.lilygo.cc/products/lora3?bg_ref=M1lDRSwoKN)
 
 TTGO T-Beam v1.2 : [Aliexpress](https://s.click.aliexpress.com/e/_DD6typJ)
 
