@@ -37,7 +37,7 @@ EBYTE E22 400M30S: [Aliexpress](https://s.click.aliexpress.com/e/_DEJNXHT)
 
 ***
 
-ESP32 + A7670 Modem [Aliexpress](https://s.click.aliexpress.com/e/_DFSlX03) , [Lilygo](https://www.lilygo.cc/products/t-sim-a7670e?bg_ref=M1lDRSwoKN) (Check for "SA" or "G" or "E" in your place)
+ESP32 + A7670 Modem ("SA"=SouthAmerica, "G"=Global, "E"=Europe) [Aliexpress](https://s.click.aliexpress.com/e/_DFSlX03) , [Lilygo](https://www.lilygo.cc/products/t-sim-a7670e?bg_ref=M1lDRSwoKN)
 
 LoRa SX1278 : [Aliexpress](https://s.click.aliexpress.com/e/_DD4l8P3) , [Aliexpress](https://s.click.aliexpress.com/e/_DDi4J4Z)
 
