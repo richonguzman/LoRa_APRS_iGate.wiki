@@ -17,11 +17,13 @@ TTGO T-Beam v1.2 SX1262 : [Aliexpress](https://s.click.aliexpress.com/e/_DC5rF0t
 
 HELTEC Wifi LoRa32 V3 : [Aliexpress](https://s.click.aliexpress.com/e/_DkubIbb)
 
-HELTEC LoRa32 V2 : (better buy HELTEC Wifi LoRa32 V3)
+HELTEC Wireless Stick Lite v3 : [Aliexpress](https://s.click.aliexpress.com/e/_DdPa7dt)
 
 HELTEC Wireless Stick : [Aliexpress](https://s.click.aliexpress.com/e/_Dm67AlJ)
 
 HELTEC HT-CT62 : [Aliexpress](https://es.aliexpress.com/item/1005005442830223.html?spm=a2g0o.store_pc_allItems_or_groupList.0.0.5eff4caeXNzgtA&pdp_npi=4%40dis%21CLP%21CLP%207%2C163%21CLP%207%2C163%21%21%217.10%217.10%21%402103249617116441885613281e847e%2112000036928775262%21sh%21CL%21173277367%21&gatewayAdapt=glo2esp)
+
+HELTEC LoRa32 V2 : (better buy HELTEC Wifi LoRa32 V3)
 
 ***
 
