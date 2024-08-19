@@ -10,4 +10,5 @@ So far this iGate has the ability to:
 - Change modes into Rx iGate, Tx+Rx iGate, Digirepeater Rx/Tx same frequency and Digirepeater Rx and Tx in different Frequencies.
 - OTA updates.
 - Syslog Server possibility.
+- TNC.
 - Support for BME280 Modules (Temperature, Humidity, Pressure).
