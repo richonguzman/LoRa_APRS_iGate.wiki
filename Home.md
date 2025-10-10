@@ -1,14 +1,9 @@
 Welcome to the CA2RXU -> LoRa_APRS_iGate wiki!
 
-This Firmware started as a DIY *LoRa APRS iGate* with just an ESP32 Wroom and a SX1278 Module and then migrated to the TTGO Lilygo LoRa boards. The main goal was always to get all the functionality of the traditional VHF APRS but with a few improvements based on new technology available.
 
-So far this iGate has the ability to:
-- Receive LoRa APRS packets and upload them to APRS-IS servers.
-- Receive the feed of APRS-IS servers and transmit packets to nearby stations.
-- Answer to Queries accessible from APRS and LoRa.
-- Transmit packet to listened stations as per APRS recommendations.
-- Change modes into Rx iGate, Tx+Rx iGate, Digirepeater Rx/Tx same frequency and Digirepeater Rx and Tx in different Frequencies.
-- OTA updates.
-- Syslog Server possibility.
-- TNC.
-- Support for BME280 Modules (Temperature, Humidity, Pressure).
+I've gathered all the questions and instructions to flash and configure your board into a LoRa iGate/Digipeater APRS stations in this pdf file.
+
+[LoRa_APRS_iGate_CA2RXU_Firmware_Manual.pdf](https://github.com/richonguzman/LoRa_APRS_iGate/docs/LoRa_APRS_iGate_CA2RXU_Firmware_Manual.pdf)
+
+
+I hope you enjoy using this firmware. 73! — CA2RXU, Valparaíso, Chile
