@@ -22,7 +22,7 @@ TTGO T-DECK (+ LoRa + GPS) : [Aliexpress](https://s.click.aliexpress.com/e/_DcQY
 
 HELTEC Wifi LoRa32 V3.2 : [Aliexpress](https://s.click.aliexpress.com/e/_onwa9hR)
 
-HELTEC Wifi LoRa32 V3 : [Aliexpress](https://s.click.aliexpress.com/e/_DkubIbb)
+HELTEC Wifi LoRa32 V3 : [Aliexpress](https://s.click.aliexpress.com/e/_c37DgZp5)
 
 HELTEC Wireless Stick Lite v3 : [Aliexpress](https://s.click.aliexpress.com/e/_DdPa7dt)
 
