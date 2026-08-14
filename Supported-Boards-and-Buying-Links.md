@@ -24,7 +24,7 @@ HELTEC Wifi LoRa32 V3.2 : [Aliexpress](https://s.click.aliexpress.com/e/_onwa9hR
 
 HELTEC Wifi LoRa32 V3 : [Aliexpress](https://s.click.aliexpress.com/e/_c37DgZp5)
 
-HELTEC Wireless Stick Lite v3 : [Aliexpress](https://s.click.aliexpress.com/e/_DdPa7dt)
+HELTEC Wireless Stick Lite v3 : [Aliexpress](https://s.click.aliexpress.com/e/_c3HPSghD)
 
 HELTEC Wireless Stick : [Aliexpress](https://s.click.aliexpress.com/e/_Dm67AlJ)
 
